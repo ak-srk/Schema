@@ -1,0 +1,3208 @@
+
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+SUNLIFE DB Schema Dashboard
+</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f1f5f9;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.domain-card{
+    border:1px solid #dbeafe;
+    border-radius:15px;
+    padding:20px;
+}
+
+.metric{
+    font-size:34px;
+    font-weight:bold;
+}
+
+.table-item{
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    padding:8px;
+    margin-top:8px;
+    font-family:monospace;
+}
+
+.button{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 15px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class='card'>
+
+<h1>
+SUNLIFE DB SCHEMA DASHBOARD
+</h1>
+
+<p>
+AML | WLM | CDD Sunlife ERD Visualization
+</p>
+
+<div class='grid'>
+
+<div>
+<div class='metric'>
+121
+</div>
+
+Total Tables
+</div>
+
+<div>
+<div class='metric'>
+71
+</div>
+
+Relationships
+</div>
+
+<div>
+<div class='metric'>
+7
+</div>
+
+Domains
+</div>
+
+</div>
+
+<br>
+
+<a
+class='button'
+href='interactive_graph.html'
+target='_blank'
+>
+Open Interactive Graph
+</a>
+
+</div>
+
+<div class='grid'>
+
+    <div class='domain-card'>
+
+    <h2>CDD</h2>
+
+    <div class='metric'>
+    25
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        cdd_customer_score_groups_archive
+        </div>
+
+        
+
+        <div class='table-item'>
+        cdd_customer_score_archive
+        </div>
+
+        
+
+        <div class='table-item'>
+        cdd_customer_score_history_archive
+        </div>
+
+        
+
+        <div class='table-item'>
+        acq_batch_group
+        </div>
+
+        
+
+        <div class='table-item'>
+        acq_batch_process
+        </div>
+
+        
+
+        <div class='table-item'>
+        customer_dynamic
+        </div>
+
+        
+
+        <div class='table-item'>
+        risk_model
+        </div>
+
+        
+
+        <div class='table-item'>
+        risk_level
+        </div>
+
+        
+
+        <div class='table-item'>
+        risk_level_transitions
+        </div>
+
+        
+
+        <div class='table-item'>
+        cdd_customer_score
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./CDD/cdd_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>AML</h2>
+
+    <div class='metric'>
+    15
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        workflow_action_reasons
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_statuses
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_actions
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_action_reason_links
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_workitem
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_document
+        </div>
+
+        
+
+        <div class='table-item'>
+        workflow_note
+        </div>
+
+        
+
+        <div class='table-item'>
+        cases
+        </div>
+
+        
+
+        <div class='table-item'>
+        det_txn_link
+        </div>
+
+        
+
+        <div class='table-item'>
+        customer_monitoring_list
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./AML/aml_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>WLM Alert</h2>
+
+    <div class='metric'>
+    9
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        alert_header
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_reasons
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_reason_context
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_alert_header
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_details_wlm
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_reason_data_wlm
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_reason_data_store_wlm
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_match_data
+        </div>
+
+        
+
+        <div class='table-item'>
+        alert_match
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./WLM_Alert/wlm alert_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>WLM LIST OPERATIONS</h2>
+
+    <div class='metric'>
+    26
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        compare_type
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_column
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_definition
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_row
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_filter
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_filter_condition
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_index
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_index_column
+        </div>
+
+        
+
+        <div class='table-item'>
+        list_data
+        </div>
+
+        
+
+        <div class='table-item'>
+        check_reason
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./WLM_LIST_OPERATIONS/wlm list operations_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>WLM LIST DATA</h2>
+
+    <div class='metric'>
+    33
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        fpfa_lu_country
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_date_types
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_description1
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_description2
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_description3
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_name_types
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_occupations
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_relationships
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_roles
+        </div>
+
+        
+
+        <div class='table-item'>
+        fpfa_lu_sanctions_references
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./WLM_LIST_DATA/wlm list data_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>WLM model</h2>
+
+    <div class='metric'>
+    8
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        wlm_number_keys
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_number_keys_alpha_keys
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_model
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_processing_group
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_pg_vc_link
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_model_metadata_ds
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_model_metadata_ba
+        </div>
+
+        
+
+        <div class='table-item'>
+        wlm_orch_logs
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./WLM_model/wlm model_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    
+
+    <div class='domain-card'>
+
+    <h2>WLM ORG UNIT LEVEL</h2>
+
+    <div class='metric'>
+    5
+    </div>
+
+    Tables
+
+    <br><br>
+
+    <h3>Key Tables</h3>
+
+    
+
+        <div class='table-item'>
+        data_source_customer
+        </div>
+
+        
+
+        <div class='table-item'>
+        data_source
+        </div>
+
+        
+
+        <div class='table-item'>
+        data_source_field
+        </div>
+
+        
+
+        <div class='table-item'>
+        business_areas
+        </div>
+
+        
+
+        <div class='table-item'>
+        data_source_check
+        </div>
+
+        
+
+    <a
+    class='button'
+    href='./WLM_ORG_UNIT_LEVEL/wlm org unit level_erd.png'
+    target='_blank'
+    >
+    Open ERD Diagram
+    </a>
+
+    </div>
+
+    </div>
+
+<div class='card'>
+
+<h2>
+Most Connected Tables
+</h2>
+
+<table>
+
+<tr>
+<th>Table</th>
+<th>Connections</th>
+</tr>
+
+
+
+    <tr>
+
+    <td>
+    list_definition
+    </td>
+
+    <td>
+    0.0833
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_column
+    </td>
+
+    <td>
+    0.0583
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_index
+    </td>
+
+    <td>
+    0.0583
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source
+    </td>
+
+    <td>
+    0.05
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_model
+    </td>
+
+    <td>
+    0.0333
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source_field
+    </td>
+
+    <td>
+    0.0333
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_action_reasons
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_header
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    compare_type
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_filter
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_filter_condition
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_data
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customers
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_reason_data_wlm
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_policy_link
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    policies
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source_check
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_with_data_source_check
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_match
+    </td>
+
+    <td>
+    0.025
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_action_reason_links
+    </td>
+
+    <td>
+    0.0167
+    </td>
+
+    </tr>
+
+    
+
+</table>
+
+</div>
+
+
+
+<div class='card'>
+
+<h2>
+Key Table Summaries
+</h2>
+
+<table>
+
+<tr>
+<th>Table</th>
+<th>Domain</th>
+<th>AI Summary</th>
+</tr>
+
+
+
+    <tr>
+
+    <td>
+    cdd_customer_score_groups_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_history_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_action_reasons
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_statuses
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_actions
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_action_reason_links
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_workitem
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_document
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_note
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cases
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    acq_batch_group
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    acq_batch_process
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_header
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_reasons
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    compare_type
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_column
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_definition
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_row
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_filter
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_filter_condition
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_index
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_index_column
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_data
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_dynamic
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    check_reason
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_cleaning
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_with_list_check
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_data_value
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_country
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_date_types
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_description1
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_description2
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_description3
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_name_types
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_occupations
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_relationships
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_roles
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_lu_sanctions_references
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_maiden_name_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_alias_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_alternative_spelling_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_associations_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_country_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_country_citizen_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_date_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_dob_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_id_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_image_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_list_row
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_pob_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_role_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_source_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_sublist_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_vessel_details
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_desc1_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_desc2_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_desc3_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_address_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_orig_script_name_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    fpfa_single_string_name_data
+    </td>
+
+    <td>
+    WLM LIST DATA
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_group_definition
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_group
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_column_trf_indata
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_column_trf
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_column_trf_params
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_number_keys
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_number_keys_alpha_keys
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_list_report
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_index_report
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_index_ssa_population
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_model
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_processing_group
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_pg_vc_link
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_model_metadata_ds
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_model_metadata_ba
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    risk_model
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Stores customer risk and scoring information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    risk_level
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Stores customer risk and scoring information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    risk_level_transitions
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Stores customer risk and scoring information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_contrib
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_history
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_reason_context
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    det_txn_link
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    acq_batch_group_run_param
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_dynamic_log
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_monitoring_list
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_details_aml
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_lookup
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_lookup_range
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_processing_bad
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_external_risk_factors
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_groups
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_processing
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source_customer
+    </td>
+
+    <td>
+    WLM ORG UNIT LEVEL
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_alert_header
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_details_wlm
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_reason_data_wlm
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_reason_data_store_wlm
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    party_role
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_policy_link
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    wlm_orch_logs
+    </td>
+
+    <td>
+    WLM model
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    organization_units
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source
+    </td>
+
+    <td>
+    WLM ORG UNIT LEVEL
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source_field
+    </td>
+
+    <td>
+    WLM ORG UNIT LEVEL
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    check_definition
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    business_areas
+    </td>
+
+    <td>
+    WLM ORG UNIT LEVEL
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    data_source_check
+    </td>
+
+    <td>
+    WLM ORG UNIT LEVEL
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_with_data_source_check
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_match_data
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_check_param
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_wdsc_param
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    list_with_custom_field_check
+    </td>
+
+    <td>
+    WLM LIST OPERATIONS
+    </td>
+
+    <td>
+    Supports watchlist ingestion and list processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    alert_match
+    </td>
+
+    <td>
+    WLM Alert
+    </td>
+
+    <td>
+    Stores AML/WLM alert and screening related information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customer_dynamic_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customers_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    customers
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    cdd_customer_score_contrib_archive
+    </td>
+
+    <td>
+    CDD
+    </td>
+
+    <td>
+    Contains customer risk and profiling information.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    workflow_workitem_link
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Supports workflow and case management processing.
+    </td>
+
+    </tr>
+
+    
+
+    <tr>
+
+    <td>
+    policies
+    </td>
+
+    <td>
+    AML
+    </td>
+
+    <td>
+    Sunlife NetReveal platform table.
+    </td>
+
+    </tr>
+
+    
+
+</table>
+
+</div>
+
+
+
+</body>
+</html>
+
